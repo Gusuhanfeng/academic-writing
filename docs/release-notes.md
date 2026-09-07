@@ -8,9 +8,12 @@
 - 重写属性清理工具：新副本输出、拒绝覆盖、保留正常图表与备注、同步移除自定义属性登记。
 - 按任务规模审查，明确未完成的渲染、域刷新和独立审查；不强制每个任务双审或禁止所有临时渲染格式。
 - 增加本地结构检查、合成正常/失败测试、行为评估规范与跨平台 CI。
+- 根据首轮 Windows CI 的实际失败，修复非中文代码页下的中文日志输出，并加入回归测试。
 - 采用 MIT 许可证；第三方资产不在授权范围。
 
 This first standalone public edition adds Chinese-first discovery and documentation, English guides and 11 paired references; makes institutional templates user-supplied; excludes private source-specific converters and internal runtimes; rewrites property cleaning to create new copies while preserving charts/notes and removing custom-property registrations consistently; scales review to the task and discloses unavailable validation; adds structural checks, synthetic success/failure tests, behavioral evaluation specifications and cross-platform CI; and uses MIT without licensing third-party assets.
+
+The initial Windows CI failure exposed non-Chinese output-code-page handling; UTF-8 CLI output and regression tests fix that issue.
 
 行为评估规范本身不代表已经执行独立智能体审查。本次发布不包含真实论文产物的逐页视觉验收。
 

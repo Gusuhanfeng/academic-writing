@@ -1,4 +1,6 @@
 import shutil
+import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -10,6 +12,14 @@ from validate_skill import validate
 
 
 class ValidationTests(unittest.TestCase):
+    def test_cli_supports_non_chinese_output_code_page(self):
+        env = dict(os.environ, PYTHONIOENCODING="cp1252")
+        result = subprocess.run(
+            [sys.executable, str(ROOT / "scripts/validate_skill.py"), str(ROOT)],
+            capture_output=True, env=env)
+        self.assertEqual(0, result.returncode, result.stderr)
+        self.assertIn("通过", result.stdout.decode("utf-8"))
+
     def test_current_package(self):
         self.assertEqual([], validate(ROOT))
 

@@ -66,6 +66,10 @@ def validate(root: Path) -> list[str]:
 
 
 if __name__ == "__main__":
+    # Redirected Windows output may default to a non-Chinese code page.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="backslashreplace")
     problems = validate(Path(sys.argv[1] if len(sys.argv) > 1 else "."))
     for problem in problems:
         print(problem)

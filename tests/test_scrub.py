@@ -1,6 +1,7 @@
 """Synthetic OOXML fixtures; no private documents or third-party templates."""
 
 import hashlib
+import os
 import subprocess
 import sys
 import tempfile
@@ -128,6 +129,14 @@ class ScrubTests(unittest.TestCase):
         command = [sys.executable, str(Path(tool.__file__)), str(source), str(output)]
         self.assertEqual(0, subprocess.run(command, capture_output=True).returncode)
         self.assertNotEqual(0, subprocess.run(command, capture_output=True).returncode)
+
+    def test_cli_errors_support_non_chinese_output_code_page(self):
+        source = self.make_package()
+        env = dict(os.environ, PYTHONIOENCODING="cp1252")
+        command = [sys.executable, str(Path(tool.__file__)), str(source), str(source)]
+        result = subprocess.run(command, capture_output=True, env=env)
+        self.assertEqual(1, result.returncode)
+        self.assertIn("输出必须是新文件", result.stderr.decode("utf-8"))
 
 
 if __name__ == "__main__":
