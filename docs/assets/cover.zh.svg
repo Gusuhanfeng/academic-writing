@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+  <title id="title">学术写作 · Academic Writing</title>
+  <desc id="desc">暖白色学术编辑风格封面。以证据为起点，让研究清晰抵达读者。右侧纸页示意将论断、来源与审查连接起来。</desc>
+  <rect width="1280" height="440" fill="#F3F0E8"/>
+  <path d="M48 67H1232M48 365H1232" stroke="#BABBAF"/>
+  <text x="48" y="42" font-family="Georgia,serif" font-size="18" letter-spacing="3" fill="#A34F3D">ACADEMIC WRITING</text>
+  <text x="1232" y="42" text-anchor="end" font-family="Consolas,monospace" font-size="13" letter-spacing="1.5" fill="#535C51">A RESEARCH WRITING SKILL</text>
+  <text x="48" y="177" font-family="'Noto Serif CJK SC','Source Han Serif SC','Songti SC',SimSun,serif" font-size="82" font-weight="700" letter-spacing="6" fill="#26332D">学术写作</text>
+  <rect x="51" y="211" width="40" height="3" fill="#A34F3D"/>
+  <text x="48" y="261" font-family="'Noto Serif CJK SC','Songti SC',SimSun,serif" font-size="28" fill="#26332D">以证据为起点，让研究清晰抵达读者。</text>
+  <text x="49" y="318" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" letter-spacing="1" fill="#61685D">中文优先 / 中英双语 / Codex &amp; Claude Code</text>
+  <g transform="translate(832 97)">
+    <rect x="27" y="0" width="319" height="245" fill="#E3E3D8" stroke="#ADB3A5"/>
+    <rect x="12" y="11" width="319" height="245" fill="#F9F7F1" stroke="#ADB3A5"/>
+    <rect x="0" y="23" width="319" height="245" fill="#FFFEF8" stroke="#ADB3A5"/>
+    <rect x="25" y="46" width="29" height="29" fill="#A34F3D"/>
+    <text x="39.5" y="66" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#FFFEF8">a</text>
+    <text x="69" y="64" font-family="Consolas,monospace" font-size="12" letter-spacing="1.5" fill="#535C51">THE WORKING PAPER</text>
+    <path d="M25 91H290" stroke="#CFD0C3"/>
+    <path d="M33 127V222" stroke="#A34F3D"/>
+    <g fill="#FFFEF8" stroke="#A34F3D"><circle cx="33" cy="126" r="4"/><circle cx="33" cy="174" r="4"/><circle cx="33" cy="222" r="4"/></g>
+    <g font-family="Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#26332D">
+      <text x="53" y="130">01  CLAIM</text><text x="53" y="178">02  SOURCE</text><text x="53" y="226">03  REVIEW</text>
+    </g>
+    <g stroke="#CACFC2" stroke-width="3"><path d="M53 141H267M53 189H237M53 237H252"/></g>
+    <text x="277" y="145" font-family="Georgia,serif" font-size="12" fill="#A34F3D">[1]</text>
+  </g>
+  <g font-family="Consolas,monospace" font-size="14" fill="#535C51" letter-spacing="1">
+    <text x="49" y="406"><tspan fill="#A34F3D">01</tspan> / EVIDENCE FIRST</text>
+    <text x="475" y="406"><tspan fill="#A34F3D">02</tspan> / AUTHOR RESPECTED</text>
+    <text x="909" y="406"><tspan fill="#A34F3D">03</tspan> / CLEAR DELIVERY</text>
+  </g>
+</svg>
