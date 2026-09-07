@@ -1,0 +1,18 @@
+{
+  "example_only": true,
+  "operation": "review",
+  "document_language": "zh-CN",
+  "source_languages": ["zh-CN", "en"],
+  "target_languages": ["zh-CN"],
+  "authoritative_language": "zh-CN",
+  "translation_mode": "mixed-source",
+  "artifact": null,
+  "sha256": null,
+  "page_or_slide_count": null,
+  "reviewed_count": 0,
+  "checks": {
+    "evidence": {"status": "UNAVAILABLE", "reason": "示例未执行 / Example not executed"},
+    "visual": {"status": "UNAVAILABLE", "reason": "示例无成品 / No example artifact"},
+    "independent_review": {"status": "UNAVAILABLE", "reason": "示例未安排 / Not performed"}
+  }
+}

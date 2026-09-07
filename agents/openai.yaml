@@ -1,0 +1,4 @@
+interface:
+  display_name: "学术写作 / Academic Writing"
+  short_description: "中文优先：学术 Word、答辩 PPT、批注修订与中英双语核验"
+  default_prompt: "使用 $academic-writing，根据我的来源与模板起草、修订或审查学术文档，保留作者修改并核对证据。"
