@@ -167,7 +167,7 @@ These checks do not establish scientific correctness or replace every-page Word 
 
 </details>
 
-Users supply institutional templates. The optional HIT profile is neither institutional endorsement nor a statement of current official requirements. This package excludes private manuscripts, institutional template binaries, logos and internal runtimes. Document creation and rendering depend on the host environment; unperformed checks must be disclosed.
+Download the anonymized [four-page Word proposal template](templates/opening-report.docx) or [six-slide PowerPoint defense template](templates/opening-defense.pptx). Both are author-provided examples. Check your department’s current requirements before submission. See the [publication notice](NOTICE.md) for the school mark.
 
 ---
 

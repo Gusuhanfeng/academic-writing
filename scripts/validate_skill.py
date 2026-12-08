@@ -2,6 +2,7 @@
 """Check public package structure and links, not scientific correctness."""
 
 import json
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -10,6 +11,10 @@ from urllib.parse import unquote
 REQUIRED = ("SKILL.md", "SKILL.en.md", "README.md", "README.en.md",
             "agents/openai.yaml", "LICENSE", "NOTICE.md")
 TEXT_SUFFIXES = {".md", ".py", ".yaml", ".yml", ".json"}
+REVIEWED_TEMPLATES = {
+    "templates/opening-defense.pptx": "c5b496d85a160d961ffc49b893ac0ae9509fffb425ac7b4e66f1c8a4616de98c",
+    "templates/opening-report.docx": "2803387691aaa823500b667d347203e22dcd1a5fc530cad30667a16877f51575",
+}
 
 
 def validate(root: Path) -> list[str]:
@@ -35,7 +40,8 @@ def validate(root: Path) -> list[str]:
     for file in files:
         relative = file.relative_to(root).as_posix()
         if file.suffix.lower() in {".docx", ".pptx", ".pdf", ".pyc"}:
-            errors.append(f"Excluded publication artifact: {relative}")
+            if relative not in REVIEWED_TEMPLATES or hashlib.sha256(file.read_bytes()).hexdigest() != REVIEWED_TEMPLATES[relative]:
+                errors.append(f"Excluded publication artifact: {relative}")
         if file.suffix not in TEXT_SUFFIXES:
             continue
         try:
