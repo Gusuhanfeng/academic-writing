@@ -4,6 +4,6 @@
 
 This is a generalized publication edition of a user-provided academic-writing skill. Institutional binary templates and their source-specific converters are excluded. Permission to use or de-identify an asset is not redistribution permission. The optional HIT profile does not imply endorsement.
 
-templates/ 包含作者提供的两份脱敏开题示例。演示稿保留哈尔滨工业大学（深圳）校标以展示原版式。学校标识的权利归其权利人所有，仓库的 [MIT 许可证](LICENSE) 适用于代码与写作规范，不授予校标使用权。
+templates/ 含三份 Word 和一份通用答辩 PPT。开题报告与演示稿沿用作者的脱敏开题材料。中期报告依据[哈工大机电工程学院发布的中期报告模板](https://sme.hit.edu.cn/2023/0905/c17970a332234/page.htm)整理。专业学位论文使用脱敏排版示例，正式提交可查阅[深圳校区书写范例](https://due.hitsz.edu.cn/info/1211/8375.htm)。演示稿保留哈尔滨工业大学（深圳）校标。仓库的 [MIT 许可证](LICENSE) 适用于代码与写作规范，学校标识及第三方材料的权利归各自权利人。
 
-The templates directory contains two anonymized author-provided examples. The presentation retains the Harbin Institute of Technology, Shenzhen mark from the original layout. Rights in the mark remain with its owner. The repository’s MIT license covers code and writing guidance and grants no rights in the mark.
+The templates directory contains Word examples for a proposal, a midterm report and a professional master’s thesis, plus one presentation shared by all defense stages. The sources above identify the midterm form and campus thesis guidance. The repository’s MIT license covers code and writing guidance. Rights in the school mark and third-party materials remain with their owners.

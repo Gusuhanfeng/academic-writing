@@ -4,6 +4,8 @@ The discoverable entry point is [SKILL.md](SKILL.md). Chinese is the maintenance
 
 ## Establish scope and the baseline
 
+For new proposals, midterm reports, theses and defense slides, copy the corresponding [default template](README.md#templates) and preserve its typography and layouts. For revisions, use the current draft. Follow any explicit template choice.
+
 1. Identify drafting, revision, read-only review or translation, then the artifact, audience, language, available sources, template and edit scope. Local polishing does not imply a whole-document rewrite.
 2. The user's current request controls actions. For formal formatting, use current institutional or journal requirements, the designated template, an approved document and generic advice in that order. Surface direct conflicts; examples provide layout, never research facts.
 3. Revise the latest author-approved file. Compare any builder against manual edits before regeneration. If no builder exists, conservative edits to a copy are valid.

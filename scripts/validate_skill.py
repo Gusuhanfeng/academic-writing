@@ -12,6 +12,8 @@ REQUIRED = ("SKILL.md", "SKILL.en.md", "README.md", "README.en.md",
             "agents/openai.yaml", "LICENSE", "NOTICE.md")
 TEXT_SUFFIXES = {".md", ".py", ".yaml", ".yml", ".json"}
 REVIEWED_TEMPLATES = {
+    "templates/master-thesis.docx": "6f54895f011287bdc06cf13e7f1569c3ff57030f28a845be0bdc4bad58e4f51b",
+    "templates/midterm-report.docx": "32e5542d755cbac34c5a9f41ede0602c084283ca791761a77df99bcef3c72a38",
     "templates/opening-defense.pptx": "c5b496d85a160d961ffc49b893ac0ae9509fffb425ac7b4e66f1c8a4616de98c",
     "templates/opening-report.docx": "2803387691aaa823500b667d347203e22dcd1a5fc530cad30667a16877f51575",
 }

@@ -167,7 +167,7 @@ These checks do not establish scientific correctness or replace every-page Word 
 
 </details>
 
-Download the anonymized [four-page Word proposal template](templates/opening-report.docx) or [six-slide PowerPoint defense template](templates/opening-defense.pptx). Both are author-provided examples. Check your department’s current requirements before submission. See the [publication notice](NOTICE.md) for the school mark.
+For new Word documents, copy the [proposal](templates/opening-report.docx), [midterm report](templates/midterm-report.docx) or [professional master’s thesis](templates/master-thesis.docx) template. For proposal, midterm and final defenses, copy the same [six-slide presentation](templates/opening-defense.pptx) and adapt its title, agenda and evidence to the stage. Preserve fonts, paragraph styles and slide layouts. For revisions, start with the author’s current draft. An explicitly requested template takes precedence. Check current departmental requirements before submission. See the [publication notice](NOTICE.md) for attribution.
 
 ---
 
