@@ -167,7 +167,7 @@ These checks do not establish scientific correctness or replace every-page Word 
 
 </details>
 
-For new Word documents, copy the [proposal](templates/opening-report.docx), [midterm report](templates/midterm-report.docx) or [professional master’s thesis](templates/master-thesis.docx) template. For proposal, midterm and final defenses, copy the same [six-slide presentation](templates/opening-defense.pptx) and adapt its title, agenda and evidence to the stage. Preserve fonts, paragraph styles and slide layouts. For revisions, start with the author’s current draft. An explicitly requested template takes precedence. Check current departmental requirements before submission. See the [publication notice](NOTICE.md) for attribution.
+For new Word documents, copy the [proposal](templates/opening-report.docx), [midterm report](templates/midterm-report.docx) or [professional master’s thesis](templates/master-thesis.docx) template. For research discussions and defenses, copy the [12-slide editable presentation](templates/opening-defense.pptx). It moves from a research decision and overall method to model internals, case provenance and the author’s actions, results, and validation. Select relevant layouts, replace illustrative structures and synthetic readings with your own material, and insert an approved institution mark. For revisions, start with the author’s current draft. An explicitly requested template takes precedence. Check current departmental requirements before submission. See the [presentation workflow](references/academic-presentation-workflow.md) and [publication notice](NOTICE.md).
 
 ---
 
