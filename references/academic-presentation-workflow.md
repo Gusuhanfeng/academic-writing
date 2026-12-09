@@ -17,7 +17,8 @@ Use this guide for research discussions, proposal and midterm presentations, and
 - Use direct disciplinary language. Remove slogans, generic transitions, workflow narration, defensive exclusions, and mechanical three-part phrasing.
 - Keep body copy regular weight. Use bold for headings and a small number of evidence-backed keywords or takeaways only. Red is an accent, not a substitute for hierarchy.
 - When using the discussion starter, retain the white background, dark blue geometric section cue, thin divider, square double-line frames and bottom-right page numbers. Prefer editable text boxes sized for their content, with sparse fills and footers. Start around 24–28 pt for titles and 16–18 pt for body text. Enlarge diagram labels to fit their nodes with padding. Accent one short phrase per body paragraph, up to four consecutive Chinese characters. Use blue for evidence, purple for methods or comparisons, orange for pending checks, and red for errors or exceedances. Diagram and plot labels may follow their own information encoding.
-- Do not place drafting notes, AI commentary, or a spoken script in speaker notes when the user requires an empty notes pane.
+- Prohibit small-print notes in the footer, margins, or alongside figures on projected slides. Put essential explanations in the body, a relevant box, or a readable caption. Split the slide if needed. Move secondary attribution and extended detail to a separate source list or appendix with readable text. Retain functional axis ticks, units, symbols, and page numbers.
+- Inspect all rendered slides. Fix any undersized explanatory note and render the affected page again. When the user requires an empty notes pane, also check the package for speaker-note parts.
 
 ## Figures and diagrams
 
@@ -27,7 +28,7 @@ Use this guide for research discussions, proposal and midterm presentations, and
 - Conceptual and process diagrams should remain editable. Use orthogonal connectors when practical, terminate arrows at node boundaries, keep feedback loops outside nodes, and inspect for broken or hidden segments.
 - Use the overview to show inputs, outputs and branches. Use the model diagram to show variables, operations and data flow. For example, a stage-modulated GRU shows its gates, hidden state and γ/β at readout. A cross-attention diagram shows Q, K, V, the score and distance penalty before Softmax, and the weighted sum. Replace the illustrative mechanics with the actual implementation.
 - Keep verified geometry, scale, axis labels and units in results plots. Distinguish series with color and line style or markers. Mark stages, deviations, tolerances or observation locations next to the data. Vector plots can accompany editable labels, structures and arrows. Preserve attribution in a source list or necessary caption and move incidental small print off the projected slide.
-- A source band or compact citation belongs on the slide when the audience must see provenance. Speaker-note citations are optional only when notes are allowed and retained.
+- When the audience must see provenance, place a readable caption beside the figure. Put full references in a source list or appendix.
 
 ## Build and QA
 
