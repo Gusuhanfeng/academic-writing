@@ -1,0 +1,8 @@
+{
+  "items":[
+    {"id":"A","kind":"paired","tags":["direct","sparse"],"source":"synthetic layout A","rights":"original","borrow":"Connect each subject with a thin line and label endpoints."},
+    {"id":"B","kind":"paired","tags":["dense"],"source":"synthetic layout B","rights":"original","borrow":"Show within-subject differences around a zero line."},
+    {"id":"C","kind":"paired","tags":["dense"],"source":"synthetic layout C","rights":"original","borrow":"Facet paired slopes by cohort."}
+  ],
+  "feedback":{"kind/paired":{"B":"like"},"task/poster":{"A":"select","C":"reject"}}
+}

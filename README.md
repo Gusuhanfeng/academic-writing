@@ -30,6 +30,10 @@
 
 <a name="use-cases"></a>
 
+## 3.0 · 从实验记录到论文和答辩
+
+[研究流程](references/zh/research-workflow.md)用同一条主张连接检索、对照实验和返修。[图表设计](references/zh/scientific-figures.md)按问题选图、筛选参考布局并核对最终尺寸。[编辑与评审](references/zh/editorial-review.md)分别处理论文、投影和讲稿。按需使用[本地工具与可运行示例](docs/tools.md)，无需另装七个项目。见[设计来源](docs/design.md)。
+
 ## 01 / 你正在写什么？
 
 | 开题与论文 | 批注与修订 | 答辩与汇报 |

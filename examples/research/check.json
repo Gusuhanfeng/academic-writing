@@ -1,0 +1,12 @@
+{
+  "claims": [{
+    "id": "accuracy-delta", "csv": "results.csv", "where": {"model":"B","split":"validation"}, "column": "accuracy",
+    "baseline": {"csv":"results.csv","where":{"model":"A","split":"validation"},"column":"accuracy"},
+    "times100": true, "places": 1,
+    "targets": [
+      {"file":"talk.md","part":"text","pattern":"验证集准确率提高了 {} 个百分点"},
+      {"file":"results.tex","part":"text","pattern":"Validation accuracy rose by {} percentage points"}
+    ]
+  }],
+  "figures": [{"id":"F1","design_mm":170,"width_mm":85,"min_pt":16,"required_pt":8,"pixels":1100,"required_ppi":300}]
+}

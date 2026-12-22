@@ -1,3 +1,9 @@
+# v3.0.0 · 统一研究与写作流程 / Integrated workflow
+
+整合本地 2.x 工具与公开版双语指南。新增研究设计、科研图表、体裁编辑、可复算示例及 Office 检查。个人配置留在本机。
+
+Combines local 2.x utilities and the public bilingual guides. Adds research design, figure planning, editing, reproducible examples and Office checks. Personal settings remain local.
+
 # v1.0.0 发布说明 / Release notes
 
 这是从本地学术写作技能整理出的首次独立公开版本。

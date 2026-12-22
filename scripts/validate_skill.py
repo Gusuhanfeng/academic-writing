@@ -10,7 +10,7 @@ from urllib.parse import unquote
 
 REQUIRED = ("SKILL.md", "SKILL.en.md", "README.md", "README.en.md",
             "agents/openai.yaml", "LICENSE", "NOTICE.md")
-TEXT_SUFFIXES = {".md", ".py", ".yaml", ".yml", ".json"}
+TEXT_SUFFIXES = {".md", ".py", ".yaml", ".yml", ".json", ".ps1", ".tex", ".csv"}
 REVIEWED_TEMPLATES = {
     "templates/master-thesis.docx": "6f54895f011287bdc06cf13e7f1569c3ff57030f28a845be0bdc4bad58e4f51b",
     "templates/midterm-report.docx": "32e5542d755cbac34c5a9f41ede0602c084283ca791761a77df99bcef3c72a38",

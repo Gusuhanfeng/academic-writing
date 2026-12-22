@@ -1,0 +1,3 @@
+model,split,accuracy
+A,validation,0.721
+B,validation,0.745

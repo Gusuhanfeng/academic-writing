@@ -30,6 +30,10 @@ This is an open set of writing instructions and local helpers, not an automated 
 
 <a name="use-cases"></a>
 
+## 3.0 · From runs to papers and talks
+
+Follow a claim through [research and revision](references/research-workflow.md), [figure design](references/scientific-figures.md) and [genre editing](references/editorial-review.md). Try the [offline checks and example](docs/tools.en.md). The [seven design references](docs/design.md) are optional reading.
+
 ## 01 / What are you working on?
 
 | Proposals & theses | Comments & revisions | Defenses & presentations |
