@@ -30,7 +30,7 @@
 
 <a name="use-cases"></a>
 
-## 3.0 · 从实验记录到论文和答辩
+## 3.1 · 从实验记录到论文和答辩
 
 [研究流程](references/zh/research-workflow.md)用同一条主张连接检索、对照实验和返修。[图表设计](references/zh/scientific-figures.md)按问题选图、筛选参考布局并核对最终尺寸。[编辑与评审](references/zh/editorial-review.md)分别处理论文、投影和讲稿。按需使用[本地工具与可运行示例](docs/tools.md)，无需另装七个项目。见[设计来源](docs/design.md)。
 
@@ -147,10 +147,11 @@ git clone https://github.com/Gusuhanfeng/academic-writing.git "$HOME/.claude/ski
 
 ## 04 / 按需展开的参考手册
 
-入口保持简洁，细节放入 **11 组中英文对应参考**。智能体只读取当前任务需要的部分。
+入口保持简洁，细节放入 **14 组中英文对应参考**。智能体只读取当前任务需要的部分。
 
 | 写作与表达 | 学术要素 | 文档与交付 |
 | :--- | :--- | :--- |
+| [编辑与评审](references/zh/editorial-review.md) | [科研图表](references/zh/scientific-figures.md) | [研究流程](references/zh/research-workflow.md) |
 | [交付模式](references/zh/deliverable-modes.md) | [引文、公式与图表](references/zh/citations-equations-figures.md) | [保守修订 Word](references/zh/reviewed-docx-revision.md) |
 | [论证与表达质量](references/zh/quality-contract.md) | [文献获取与文献库](references/zh/literature-acquisition-and-library.md) | [文件组织与命名](references/zh/artifact-organization-and-naming.md) |
 | [答辩演示工作流](references/zh/academic-presentation-workflow.md) | [研究范式、伦理与统计](references/zh/research-paradigms-ethics-statistics.md) | [审查与交付](references/zh/review-and-release.md) |
@@ -168,7 +169,7 @@ git clone https://github.com/Gusuhanfeng/academic-writing.git "$HOME/.claude/ski
 python scripts/scrub_ooxml_metadata.py source.docx clean.docx
 ```
 
-需要 Python 3.10+，仅使用标准库。输出必须是新文件。它不清理正文身份、批注、修订、图片或嵌入数据，**不是完整脱敏器**。详见[工具说明](docs/tools.md)。
+属性清理需 Python 3.10+ 标准库。绘图、缩略图、公式和 Office 预览依赖见工具说明。输出必须是新文件。它不清理正文身份、批注、修订、图片或嵌入数据，**不是完整脱敏器**。详见[工具说明](docs/tools.md)。
 
 <details>
 <summary><strong>开发者检查与行为评估</strong></summary>

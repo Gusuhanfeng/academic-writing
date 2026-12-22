@@ -1,6 +1,6 @@
 # HIT Template Profile (optional)
 
-Read only when the user explicitly chooses a HIT (Harbin Institute of Technology) template. No institutional Word/PPT files are bundled; current official validity and endorsement are not asserted.
+Read only when the user explicitly chooses a HIT (Harbin Institute of Technology) template. The package includes adapted Word and PPT examples. Check [provenance](../NOTICE.md) and current requirements.
 
 1. Obtain a current template the user is authorized to use and verify university/faculty requirements. Never infer affiliation.
 2. Record provenance, version and applicability. Current written requirements precede the designated template; peer files provide layout evidence only.

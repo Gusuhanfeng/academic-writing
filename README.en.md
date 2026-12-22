@@ -30,7 +30,7 @@ This is an open set of writing instructions and local helpers, not an automated 
 
 <a name="use-cases"></a>
 
-## 3.0 · From runs to papers and talks
+## 3.1 · From runs to papers and talks
 
 Follow a claim through [research and revision](references/research-workflow.md), [figure design](references/scientific-figures.md) and [genre editing](references/editorial-review.md). Try the [offline checks and example](docs/tools.en.md). The [seven design references](docs/design.md) are optional reading.
 
@@ -134,10 +134,11 @@ Use focused checks for local edits and a broader workflow for substantive rewrit
 
 ## 04 / A handbook that opens as needed
 
-A concise entry point routes to **11 paired Chinese–English references**. The agent reads only the guides relevant to the task.
+A concise entry point routes to **14 paired Chinese–English references**. The agent reads only the guides relevant to the task.
 
 | Writing & expression | Scholarly elements | Documents & delivery |
 | :--- | :--- | :--- |
+| [Editing](references/editorial-review.md) | [Figures](references/scientific-figures.md) | [Research](references/research-workflow.md) |
 | [Deliverable modes](references/deliverable-modes.md) | [Citations, equations & figures](references/citations-equations-figures.md) | [Conservative Word revision](references/reviewed-docx-revision.md) |
 | [Argument & writing quality](references/quality-contract.md) | [Literature acquisition & libraries](references/literature-acquisition-and-library.md) | [Organization & naming](references/artifact-organization-and-naming.md) |
 | [Defense presentation workflow](references/academic-presentation-workflow.md) | [Research, ethics & statistics](references/research-paradigms-ethics-statistics.md) | [Review & delivery](references/review-and-release.md) |
@@ -155,7 +156,7 @@ The included helper creates properties-cleaned DOCX / PPTX copies: **no source o
 python scripts/scrub_ooxml_metadata.py source.docx clean.docx
 ```
 
-Requires Python 3.10+ and the standard library only. Output must be a new file. Body identities, comments, revisions, images and embedded data remain: **this is not a complete anonymizer**. See the [tool guide](docs/tools.en.md).
+Metadata cleanup uses the Python 3.10+ standard library. See the tool guide for optional dependencies. Output must be a new file. Body identities, comments, revisions, images and embedded data remain: **this is not a complete anonymizer**. See the [tool guide](docs/tools.en.md).
 
 <details>
 <summary><strong>Developer checks & behavioral evaluation</strong></summary>

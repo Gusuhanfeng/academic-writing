@@ -15,6 +15,8 @@ Start at the first unresolved dependency. Check existing runs, reverse-outline a
 - Check a small batch, manual metric and negative control, then reproduce the baseline. Predict what would distinguish rival explanations. Change one component on matched units at comparable cost. Report dispersion, failures and cost. Attribute simultaneous changes to the combination.
 - Log input fingerprint, configuration, command, environment, run ID, state, outputs, remaining budget and next action. Stop expansion at deadline, budget limit, agreed plateau or invalid data. On resume inspect running jobs, artifacts and configuration before retrying. Keep failed runs separate. Without execution authority produce a plan.
 
+For multiple runs adapt the [ledger](../examples/research/study.json). Run [study_plan.py](../docs/tools.en.md) to check input changes, budget and section evidence before resuming.
+
 ## Manuscript and revision
 
 Map venue limits, anonymity, sections, figure slots and aspect ratios to evidence IDs. Give each section its question, evidence, conclusion and dependencies. Stabilize methods and results before interpretation, introduction and abstract. Share terminology, bibliography and [figures](scientific-figures.md). Compile with the template engine and bibliography backend until references settle. Inspect undefined labels, boxes, fonts, page limits and anonymity. Use [release checks](review-and-release.md) for Office.

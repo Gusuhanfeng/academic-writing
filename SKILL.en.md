@@ -18,7 +18,7 @@ For research discussions with an audience new to the project, use the [editable 
 
 ## One evidence trail
 
-Consult LOCAL.md if present for applicable preferences. Start at the earliest unresolved dependency. Follow [research](references/research-workflow.md) to test alternatives and plan bounded runs. Carry each claim ID into [figures](references/scientific-figures.md), captions, manuscript, translations, slides and responses. Use [tools](docs/tools.en.md) to propagate and check changed values. Verify evidence before reading interpretations. Apply [editing](references/editorial-review.md) to reasoning, genre and voice. Skip unrelated steps.
+Consult ~/.agents/academic-writing-private/LOCAL.md if present for applicable preferences. Start at the earliest unresolved dependency. Follow [research](references/research-workflow.md) to test alternatives and plan bounded runs. Carry each claim ID into [figures](references/scientific-figures.md), captions, manuscript, translations, slides and responses. Use [tools](docs/tools.en.md) to propagate and check changed values. Verify evidence before reading interpretations. Apply [editing](references/editorial-review.md) to reasoning, genre and voice. Skip unrelated steps.
 
 ## Essential requirements
 
@@ -34,7 +34,7 @@ Consult LOCAL.md if present for applicable preferences. Start at the earliest un
 
 ## Local helper
 
-Follow the [tool guide](docs/tools.en.md). Profile CSVs with research_check.py profile, plot pairs with paired_plot.py and shortlist layouts with figure_gallery.py. For shared numbers adapt the [manifest](examples/research/check.json), run research_check.py verify and reread context. Use ooxml_audit.py and compare_ooxml.py before inspecting rendered pages. Preserve symbol identity and editability when adjusting fonts. Require user authorization for external publication.
+Follow the [tool guide](docs/tools.en.md). Use study_plan.py to check a [research ledger](examples/research/study.json) before drafting. Check live jobs separately. Profile CSVs with research_check.py profile, plot with paired_plot.py or data_plot.py and verify the resulting qa.json at final placement. Preview references with figure_gallery.py. Save long-term feedback only on request. Use revision_check.py to flag changes across drafts. Preserve paragraph function during polishing unless restructuring is requested. For shared numbers adapt the [manifest](examples/research/check.json), run research_check.py verify and reread context. Use ooxml_audit.py and compare_ooxml.py before inspecting rendered pages. Preserve symbol identity and editability when adjusting fonts. Require user authorization for external publication.
 
 `python scripts/scrub_ooxml_metadata.py source.docx output.docx` writes a new properties-cleaned copy and refuses overwrites. Run it only when needed. It does not anonymize body text, comments, revisions, notes, images or embedded data. See [tool documentation](docs/tools.en.md).
 

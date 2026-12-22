@@ -41,7 +41,9 @@ def validate(root: Path) -> list[str]:
              and not any(x in {".git", "__pycache__", ".venv", "dist"} for x in p.relative_to(root).parts)]
     for file in files:
         relative = file.relative_to(root).as_posix()
-        if file.suffix.lower() in {".docx", ".pptx", ".pdf", ".pyc"}:
+        if file.name == "LOCAL.md" or relative.startswith(("local-inputs/", "outputs/")):
+            errors.append(f"Private workspace file: {relative}")
+        if file.suffix.lower() in {".doc", ".ppt", ".docx", ".pptx", ".pdf", ".pyc", ".docm", ".pptm"}:
             if relative not in REVIEWED_TEMPLATES or hashlib.sha256(file.read_bytes()).hexdigest() != REVIEWED_TEMPLATES[relative]:
                 errors.append(f"Excluded publication artifact: {relative}")
         if file.suffix not in TEXT_SUFFIXES:

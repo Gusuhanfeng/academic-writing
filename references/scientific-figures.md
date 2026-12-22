@@ -24,4 +24,6 @@ Carry the [claim ID](research-workflow.md) into the figure. Specify the comparis
 7. Audit in four passes. **Inputs** cover units, missingness, independence and pairing. **Implementation** covers rerun, filters, axes and legend mapping. **Numbers** cover a hand-checked point and difference, sample sizes, intervals, direction and text. **Rendering** covers final placement, clipping, overlap, line weights, legend, isolated punctuation and accessible contrast. Repeat from the earliest affected pass.
 8. Record sources, sample sizes, estimates, transforms, exclusions and open issues. Caption the subject, reading key and finding. Deliver only requested formats.
 
+Use the [plot commands](../docs/tools.en.md) for paired, strip, scatter, line and ECDF plots. Verify the generated qa.json and inspect the PNG. Other chart types need custom code.
+
 At 85 mm a 170 mm design halves 16 pt to 8 pt. A 1100 px image gives about 329 ppi. Use venue thresholds and also test projection at viewing distance.

@@ -1,8 +1,8 @@
 ---
 name: academic-writing
-description: 研究设计、文献综述、实验复核、科研绘图、学术润色、审稿回复与 LaTeX 论文写作。Research design, scientific visualization, editing and rebuttal。中文优先的学术写作技能：起草、审查或保守修订开题报告、学位论文、带批注 Word 和答辩 PPT，核验引文、公式与双语含义。Chinese-first academic DOCX/PPTX drafting, review, revision and bilingual consistency. Use when academic argument, evidence or reviewer feedback matters; not for unrelated Office tasks.
+description: 用于研究设计、文献综述、实验核验、科研绘图、学术润色、审稿回复及论文答辩。Use for evidence-based research writing, revision and review across LaTeX, Word and academic slides in Chinese or English.
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
 ---
 
 # 学术写作 / Academic Writing
@@ -25,11 +25,11 @@ metadata:
 
 ## 一条证据贯穿各项交付
 
-有本机 LOCAL.md 时读取适用的个人偏好。先确定读者需要做的判断，从现有材料缺失的第一步开始。局部任务只走相关步骤。
+若存在用户维护的 ~/.agents/academic-writing-private/LOCAL.md，可按需读取其中的格式偏好。个人资料留在技能目录之外。先确定读者需要做的判断，从现有材料缺失的第一步开始。局部任务只走相关步骤。
 
 - 研究与实验先找最近的反例，明确对照、可证伪条件和资源边界。用主张编号串起原始记录、分析、图表、论述及答辩。长任务先查已有进度。
 - 数据图先核对样本与单位，再选图、渲染和复算。参考图提取布局，长期偏好与单次选择分开。证据更新后同步相关数字、题注、译文、讲稿和回复。
-- 写作先检查论证和体裁，再逐句润色。先按原始材料核对结论，再对照作者解释。下面每行是同一流程的一个入口。
+- 写作先检查论证和体裁，再逐句润色。先按原始材料核对结论，再对照作者解释。润色保留段落功能，重构仅在任务需要时进行。
 
 ## 按需读取
 
@@ -67,9 +67,17 @@ metadata:
 
 ## 本地辅助工具
 
-按[工具说明](docs/tools.md)从技能根目录运行。CSV 先用 research_check.py profile 定位缺失和重复，配对比较可用 paired_plot.py。筛选参考构图用 figure_gallery.py。一个数字出现在多份材料时，仿照[示例](examples/research/check.json)建立临时绑定，运行 research_check.py verify 后复读语境。审查 Office 包用 ooxml_audit.py，改稿前后用 compare_ooxml.py，渲染后逐页检查。公式换字体时分清符号身份、字形和可编辑性。对外发布和上传按用户授权执行。
+从技能根目录按[工具指南](docs/tools.md)运行。本地检查只覆盖显式输入，交付前核实语境和实际渲染。
 
-`python scripts/scrub_ooxml_metadata.py source.docx output.docx` 生成清理文档属性后的新副本，拒绝覆盖。仅在任务需要时调用。它不清除正文身份信息、批注、修订、备注、图片或嵌入数据，也不能证明文件已匿名。详见 [工具说明](docs/tools.md)。
+|手头材料|从这里开始|如何处理结果|
+|---|---|---|
+|实验与论断清单|study_plan.py，见[样例](examples/research/study.json)|先解决证据冲突，再按章节起草。另查实际进程与授权预算。|
+|原始 CSV|research_check.py profile → paired_plot.py 或 data_plot.py → research_check.py verify|检查独立单位与缺失。按最终栏宽复核 qa.json，再目检成图。|
+|参考图|figure_gallery.py|预览后按当前任务选择，明确要求才保存长期偏好。|
+|多稿数字、修订|research_check.py verify，见[绑定](examples/research/check.json)。改稿前后用 revision_check.py|回到原始来源核对差异。保留有依据的修改。|
+|Office 文件|ooxml_audit.py、compare_ooxml.py、render_office.ps1|分别检查结构、内容差异和渲染。属性清理仍需人工检查正文、批注和嵌入数据。|
+
+对外发布或上传按用户授权执行。
 
 ## 完成说明
 

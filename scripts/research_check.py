@@ -2,6 +2,8 @@
 import argparse
 import csv
 import hashlib
+import struct
+from statistics import median, quantiles
 import json
 import zipfile
 import re
@@ -60,6 +62,14 @@ def profile(path, group=None, pair=None):
         if numeric and len(numeric) == len(values):
             info.update(min=str(min(numeric)), max=str(max(numeric)),
                         nonpositive=sum(x <= 0 for x in numeric))
+            info["median"] = str(median(numeric))
+            if len(numeric) >= 4:
+                q1, _, q3 = quantiles(numeric, n=4, method="inclusive")
+                fence = (q3 - q1) * Decimal("1.5")
+                info.update(q1=str(q1), q3=str(q3),
+                            outside_fences=sum(x < q1-fence or x > q3+fence for x in numeric))
+        elif numeric:
+            info["mixed_numeric_text"] = True
         columns[k] = info
     report = {"rows": len(data), "columns": columns,
               "repeated_rows": len(data) - len({tuple(r.values()) for r in data})}
@@ -142,6 +152,23 @@ def geometry(fig):
     return out, errors
 
 
+def figure_check(base, item):
+    fig = dict(item)
+    actual = {}
+    if "png" in fig:
+        data = local(base, fig["png"]).read_bytes()
+        if (data[:16] != b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR" or len(data) < 45
+                or data[-12:] != b"\0\0\0\0IEND\xaeB\x60\x82"):
+            raise ValueError("Expected PNG with IHDR and IEND")
+        width, height = struct.unpack(">II", data[16:24])
+        if min(width, height) <= 0 or fig.get("pixels", width) != width:
+            raise ValueError("PNG dimensions invalid or inconsistent with manifest")
+        fig["pixels"] = width
+        actual = {"raster_px": [width, height], "sha256": hashlib.sha256(data).hexdigest()}
+    report, errors = geometry(fig)
+    return {**report, **actual}, errors
+
+
 def verify(path):
     base = path.resolve().parent
     spec = json.loads(path.read_text("utf-8-sig"))
@@ -163,7 +190,7 @@ def verify(path):
                 raise ValueError("Missing or duplicate id")
             seen.add(uid)
             if group == "figures":
-                row, errors = geometry(item)
+                row, errors = figure_check(base, item)
             else:
                 value, digest = binding(base, item)
                 hashes = [digest]
@@ -194,6 +221,11 @@ def verify(path):
                     before, after = pattern.split("{}")
                     regex = re.escape(before) + r"(?<![\d.,+\-−])" + re.escape(expected) + r"(?!\d|[.,]\d)" + re.escape(after)
                     matches = sum(len(re.findall(regex, line)) for line in docs[file].get(target["part"], []))
+                    if before.strip() and after.strip():
+                        variant = re.escape(before) + r"[+\-−]?\d+(?:[.,]\d+)*" + re.escape(after)
+                        count = sum(len(re.findall(variant, line)) for line in docs[file].get(target["part"], []))
+                        if count > matches and matches:
+                            errors.append(f"target {i}: conflicting number in the same context")
                     if matches != 1:
                         errors.append(f"target {i}: expected one literal match, got {matches}")
                 row = {"expected": expected, "sources_sha256": hashes, "targets": len(targets)}

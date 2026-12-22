@@ -1,3 +1,9 @@
+# v3.1.0 · 研究记录、图表与修订 / Evidence, plots and revisions
+
+[本地工具](tools.md)新增实验记录交接、五类图的导出检查、图库预览和改稿差异定位。个人配置与模板放在安装目录外。
+
+[Offline tools](tools.en.md) now cover study handoff, export checks for five plot types, reference previews and revision flags. Keep private preferences and assets outside the installation.
+
 # v3.0.0 · 统一研究与写作流程 / Integrated workflow
 
 整合本地 2.x 工具与公开版双语指南。新增研究设计、科研图表、体裁编辑、可复算示例及 Office 检查。个人配置留在本机。

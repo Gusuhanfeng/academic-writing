@@ -1,0 +1,19 @@
+{
+  "question": "Synthetic example: does B improve validation accuracy over A?",
+  "budget": 3,
+  "runs": [
+    {"id":"comparison", "status":"done", "cost":1,
+     "config":"Simulated paired comparison on the same split",
+     "output":"results.csv", "sha256_lf":"8d58c8ac02a3d6982795713214d1fa4114397d438403b86dbdc5c783e22608b1"},
+    {"id":"ablation", "status":"planned", "cost":1,
+     "config":"Remove one component from B while keeping the validation split fixed"}
+  ],
+  "checks":"check.json",
+  "claims":[
+    {"id":"accuracy-delta", "runs":["comparison"], "status":"observed",
+     "destinations":["Results", "Talk"], "check":"accuracy-delta",
+     "limit":"Differences between bundles do not isolate components."},
+    {"id":"component", "runs":["ablation"], "status":"hypothesis",
+     "destinations":["Future work"], "limit":"Requires a matched ablation."}
+  ]
+}

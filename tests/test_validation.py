@@ -23,6 +23,16 @@ class ValidationTests(unittest.TestCase):
     def test_current_package(self):
         self.assertEqual([], validate(ROOT))
 
+    def test_private_files_are_not_publishable(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp) / "academic-writing"
+            shutil.copytree(ROOT, root, ignore=shutil.ignore_patterns(".git", "__pycache__", "dist"))
+            (root / "LOCAL.md").write_text("private", encoding="utf-8")
+            (root / "private.doc").write_bytes(b"private")
+            errors = validate(root)
+            self.assertIn("Private workspace file: LOCAL.md", errors)
+            self.assertIn("Excluded publication artifact: private.doc", errors)
+
     def test_missing_translation_and_broken_link(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp) / "academic-writing"

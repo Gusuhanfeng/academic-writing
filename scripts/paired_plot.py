@@ -1,7 +1,7 @@
 """Render matched observations and report the mean within-pair change."""
 import argparse
 from collections import Counter
-import json
+from data_plot import canvas, export
 from decimal import Decimal
 from pathlib import Path
 
@@ -26,17 +26,13 @@ def main():
     p.add_argument("output", type=Path)
     for key in ("pair", "group", "value", "before", "after", "ylabel"):
         p.add_argument("--" + key, required=True)
+    p.add_argument("--font")
     args = p.parse_args()
     try:
         data = paired(args.source, args.pair, args.group, args.value, args.before, args.after)
-        args.output.mkdir()
-    except (ValueError, OSError, KeyError) as exc:
+        fig, ax = canvas(args.font)
+    except (ValueError, OSError, KeyError, ImportError) as exc:
         p.error(str(exc))
-    import matplotlib
-    matplotlib.use("Agg")
-    import matplotlib.pyplot as plt
-    plt.rcParams.update({"font.size": 9, "pdf.fonttype": 42, "text.parse_math": False})
-    fig, ax = plt.subplots(figsize=(85 / 25.4, 70 / 25.4), layout="constrained")
     for line in data:
         ax.plot([0, 1], list(map(float, line)), color="#646464", lw=1)
     for x in (0, 1):
@@ -48,14 +44,13 @@ def main():
     ax.set_xticks([0, 1], [args.before, args.after])
     ax.set_xlim(-0.24, 1.24)
     ax.set_ylabel(args.ylabel)
-    ax.spines[["top", "right"]].set_visible(False)
-    for ext in ("svg", "pdf", "png"):
-        fig.savefig(args.output / ("paired." + ext), dpi=360)
-    plt.close(fig)
     delta = sum((b - a for a, b in data), Decimal(0)) / len(data)
     report = {"n_pairs": len(data), "from": args.before, "to": args.after,
               "value": args.value, "mean_paired_change": str(delta)}
-    (args.output / "summary.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    try:
+        export(fig, args.source, args.output, "paired", report)
+    except (ValueError, OSError, Warning) as exc:
+        p.error(str(exc))
 
 
 if __name__ == "__main__":
