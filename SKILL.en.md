@@ -4,7 +4,7 @@ The discoverable entry point is [SKILL.md](SKILL.md). Chinese is the maintenance
 
 ## Establish scope and the baseline
 
-For new proposals, midterm reports, theses and defense slides, copy the corresponding [default template](README.md#templates) and preserve its typography and layouts. For revisions, use the current draft. Follow any explicit template choice.
+For new proposals, midterm reports, theses and defense slides, copy the corresponding [default template](README.md#templates) and preserve its typography and layouts. For revisions, use the current draft. Follow any explicit template choice. Fill affiliations and author fields from supplied information and remove inapplicable institutional identifiers.
 
 For research discussions with an audience new to the project, use the [editable presentation starter](templates/opening-defense.pptx) and [presentation workflow](references/academic-presentation-workflow.md). Select layouts that establish the decision first, then show methods, case provenance, the author’s actions, evidence boundaries, and validation.
 
@@ -18,7 +18,7 @@ For research discussions with an audience new to the project, use the [editable 
 
 ## One evidence trail
 
-Consult ~/.agents/academic-writing-private/LOCAL.md if present for applicable preferences. Start at the earliest unresolved dependency. Follow [research](references/research-workflow.md) to test alternatives and plan bounded runs. Carry each claim ID into [figures](references/scientific-figures.md), captions, manuscript, translations, slides and responses. Use [tools](docs/tools.en.md) to propagate and check changed values. Verify evidence before reading interpretations. Apply [editing](references/editorial-review.md) to reasoning, genre and voice. Skip unrelated steps.
+Follow the current formatting brief, approved draft and project conventions. Open a report with its research question. Remove assignment boilerplate, mechanical cross-references and irrelevant disclaimers while preserving material limitations. Start at the earliest unresolved dependency. Follow [research](references/research-workflow.md) to test alternatives and plan bounded runs. Carry each claim ID into [figures](references/scientific-figures.md), captions, manuscript, translations, slides and responses. Use [tools](docs/tools.en.md) to propagate and check changed values. Verify evidence before reading interpretations. Apply [editing](references/editorial-review.md) to reasoning, genre and voice. Skip unrelated steps.
 
 ## Essential requirements
 

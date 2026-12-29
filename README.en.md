@@ -69,7 +69,9 @@ The [local checker](docs/tools.en.md) can recalculate configured metrics and che
 
 <a name="templates"></a>
 
-## Editable templates
+## University templates and presentation starter
+
+The [Harbin Institute of Technology profile](references/hit-template-profile.md) covers proposal, progress and thesis formats. The editable slides use generic placeholders for institutional branding.
 
 | Template | Starting point |
 | :--- | :--- |

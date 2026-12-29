@@ -69,7 +69,9 @@ git clone https://github.com/Gusuhanfeng/academic-writing.git "$HOME/.claude/ski
 
 <a name="templates"></a>
 
-## 可编辑模板
+## 高校模板与通用演示底稿
+
+仓库收录的 **[哈尔滨工业大学（HIT）模板](references/zh/hit-template-profile.md)** 可用作开题、中期和硕士论文的排版参考。答辩底稿采用通用院校占位符，可换用其他学校的标识和版式。
 
 | 模板 | 适合从哪里开始 |
 | :--- | :--- |
