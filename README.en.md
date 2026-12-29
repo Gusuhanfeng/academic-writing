@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/cover.en.svg" width="100%" alt="Academic Writing" />
+  <img src="docs/assets/editorial-ivory.en.svg" width="100%" alt="Academic Writing" />
 </p>
 
 <p align="center">

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/cover.zh.svg" width="100%" alt="学术写作 · Academic Writing" />
+  <img src="docs/assets/editorial-ivory.zh.svg" width="100%" alt="学术写作 · Academic Writing" />
 </p>
 
 <p align="center">
