@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <strong>中文</strong> · <a href="README.en.md">English</a>　 /　 <a href="#quick-start">安装</a>　 <a href="#templates">模板</a>　 <a href="docs/tools.md">工具</a>　 <a href="https://github.com/Gusuhanfeng/academic-writing/releases">版本下载</a>
+  <strong>中文</strong> · <a href="README.en.md">English</a>　 /　 <a href="#workflow">效果预览</a>　 <a href="#quick-start">安装</a>　 <a href="#templates">模板</a>　 <a href="docs/tools.md">工具</a>　 <a href="https://github.com/Gusuhanfeng/academic-writing/releases">版本下载</a>
 </p>
 
 **Academic Writing** 是一套面向 Codex 和 Claude Code 的中英文学术写作技能。可以从一份开题提纲、一张实验表或导师批注过的 Word 开始，也可以直接接手正在修改的论文和答辩稿。
 
+[![双语改稿示例：保留观察到的关联，删去因果推断](docs/assets/manuscript-review.zh.svg)](references/zh/editorial-review.md)
 <a name="use-cases"></a>
 
 ## 你现在写到哪一步了？
@@ -44,7 +45,7 @@ git clone https://github.com/Gusuhanfeng/academic-writing.git "$HOME/.claude/ski
 
 <a name="workflow"></a>
 
-## 从一份材料开始
+## 使用示例与成品预览
 
 **按批注修改论文**
 
@@ -54,6 +55,7 @@ git clone https://github.com/Gusuhanfeng/academic-writing.git "$HOME/.claude/ski
 
 > 这张表记录了同一批样本在不同条件下的表现。我想看哪些样本变化最大。请比较几种画法，保留样本之间的配对关系，按论文栏宽检查图例和坐标轴，附上绘图脚本。
 
+[![组内分布、配对变化与累积分布示意](docs/assets/figure-studies.zh.svg)](references/zh/scientific-figures.md)
 **准备答辩**
 
 > 听众第一次接触这个课题。请从论文里选一个真实案例，讲清原方法在哪里出错、我们改了什么、如何验证改动有效。沿用我的答辩模板，讲稿写进备注。
@@ -67,12 +69,14 @@ git clone https://github.com/Gusuhanfeng/academic-writing.git "$HOME/.claude/ski
 
 </details>
 
+[![答辩底稿实页：检索流程与词项权重](docs/assets/seminar-preview.png)](templates/opening-defense.pptx)
 <a name="templates"></a>
 
 ## 高校模板与通用演示底稿
 
 仓库收录的 **[哈尔滨工业大学（HIT）模板](references/zh/hit-template-profile.md)** 可用作开题、中期和硕士论文的排版参考。答辩底稿采用通用院校占位符，可换用其他学校的标识和版式。
 
+[![硕士论文模板实页：封面、目录和方法章节](docs/assets/thesis-preview.png)](templates/master-thesis.docx)
 | 模板 | 适合从哪里开始 |
 | :--- | :--- |
 | [开题报告 · Word](templates/opening-report.docx) | 整理研究问题、已有工作的局限和拟采用的方法。 |

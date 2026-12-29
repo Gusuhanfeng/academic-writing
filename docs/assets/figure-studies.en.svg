@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="510" viewBox="0 0 1200 510" role="img"><title>Three views of the same paired samples</title>
+<rect width="1200" height="510" fill="#F6F4ED"/>
+<text x="41" y="58" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="36" fill="#233930" text-anchor="start">Three views of the same paired samples</text>
+<text x="1158" y="55" font-family="Consolas, monospace" font-weight="700" font-size="21" fill="#A04430" text-anchor="end">ILLUSTRATIVE DATA</text>
+<path d="M40 84L1160 84" stroke="#C6CABD" stroke-width="1"/>
+<text x="42" y="136" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="32" fill="#A04430" text-anchor="start">a</text>
+<text x="77" y="135" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="700" font-size="26" fill="#233930" text-anchor="start">Distributions</text>
+<path d="M55 166L55 391" stroke="#52645A" stroke-width="2"/>
+<path d="M55 391L379 391" stroke="#52645A" stroke-width="2"/>
+<circle cx="137.2" cy="226.2" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="110.5" cy="228.6" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="142.4" cy="232.2" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="127.3" cy="236.8" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="139.9" cy="248.6" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="100.8" cy="257.2" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="140.2" cy="259.8" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="136.2" cy="264.1" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="102.6" cy="267.0" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="122.7" cy="272.2" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="130.4" cy="275.8" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="115.7" cy="285.1" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="105.0" cy="288.1" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="128.5" cy="294.4" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="131.7" cy="297.5" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="131.9" cy="301.9" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="132.5" cy="302.5" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="105.0" cy="319.5" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="150.3" cy="326.8" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="125.3" cy="336.4" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="134.7" cy="338.6" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="117.2" cy="342.1" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="122.9" cy="342.6" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="101.4" cy="343.5" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="115.1" cy="348.7" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<circle cx="137.1" cy="352.2" r="5.6" fill="#216C66" stroke="#fffef8" stroke-width="1"/>
+<path d="M84 291L168 291" stroke="#233930" stroke-width="4"/>
+<text x="126" y="423" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="22" fill="#233930" text-anchor="middle">A</text>
+<circle cx="309.4" cy="189.9" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="283.7" cy="192.8" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="318.2" cy="203.2" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="307.9" cy="212.2" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="315.2" cy="214.9" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="303.4" cy="220.5" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="280.4" cy="228.3" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="328.3" cy="230.8" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="330.7" cy="243.9" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="327.2" cy="248.6" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="319.4" cy="252.4" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="299.3" cy="265.0" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="290.5" cy="266.3" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="310.7" cy="268.3" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="305.9" cy="280.2" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="292.3" cy="281.8" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="314.1" cy="285.0" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="319.0" cy="285.1" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="290.6" cy="294.0" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="282.9" cy="298.8" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="331.9" cy="304.4" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="321.1" cy="313.3" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="283.1" cy="321.7" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="279.7" cy="339.0" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="302.7" cy="359.4" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<circle cx="325.4" cy="371.4" r="5.6" fill="#A04430" stroke="#fffef8" stroke-width="1"/>
+<path d="M264 267L348 267" stroke="#233930" stroke-width="4"/>
+<text x="306" y="423" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="22" fill="#233930" text-anchor="middle">B</text>
+<text x="214" y="474" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="400" font-size="23" fill="#52645A" text-anchor="middle">Where is each median?</text>
+<text x="424" y="136" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="32" fill="#A04430" text-anchor="start">b</text>
+<text x="459" y="135" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="700" font-size="26" fill="#233930" text-anchor="start">Paired changes</text>
+<path d="M437 166L437 391" stroke="#52645A" stroke-width="2"/>
+<path d="M437 391L761 391" stroke="#52645A" stroke-width="2"/>
+<path d="M508 267L688 212" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 232L688 203" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 339L688 268" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 237L688 215" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 302L688 280" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 302L688 252" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 264L688 231" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 285L688 265" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 349L688 359" stroke="#A04430" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M508 343L688 285" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 342L688 339" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 319L688 313" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 327L688 285" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 343L688 304" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 226L688 193" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 336L688 371" stroke="#A04430" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M508 257L688 244" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 294L688 294" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 272L688 228" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 297L688 322" stroke="#A04430" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M508 260L688 190" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 229L688 249" stroke="#A04430" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M508 352L688 282" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 249L688 221" stroke="#7AA69A" stroke-width="2"/>
+<path d="M508 288L688 299" stroke="#A04430" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M508 276L688 266" stroke="#7AA69A" stroke-width="2"/>
+<circle cx="508.0" cy="226.2" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="228.6" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="232.2" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="236.8" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="248.6" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="257.2" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="259.8" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="264.1" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="267.0" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="272.2" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="275.8" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="285.1" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="288.1" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="294.4" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="297.5" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="301.9" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="302.5" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="319.5" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="326.8" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="336.4" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="338.6" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="342.1" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="342.6" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="343.5" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="348.7" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="508.0" cy="352.2" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<text x="508" y="423" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="22" fill="#233930" text-anchor="middle">A</text>
+<circle cx="688.0" cy="189.9" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="192.8" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="203.2" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="212.2" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="214.9" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="220.5" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="228.3" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="230.8" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="243.9" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="248.6" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="252.4" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="265.0" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="266.3" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="268.3" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="280.2" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="281.8" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="285.0" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="285.1" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="294.0" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="298.8" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="304.4" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="313.3" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="321.7" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="339.0" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="359.4" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<circle cx="688.0" cy="371.4" r="4" fill="#233930" stroke="#fffef8" stroke-width="1"/>
+<text x="688" y="423" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="22" fill="#233930" text-anchor="middle">B</text>
+<text x="596" y="474" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="400" font-size="23" fill="#52645A" text-anchor="middle">Dashed lines show declines</text>
+<text x="806" y="136" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="32" fill="#A04430" text-anchor="start">c</text>
+<text x="841" y="135" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="700" font-size="26" fill="#233930" text-anchor="start">Cumulative distributions</text>
+<path d="M819 166L819 391" stroke="#52645A" stroke-width="2"/>
+<path d="M819 391L1143 391" stroke="#52645A" stroke-width="2"/>
+<path d="M820 390H868V382H873V374H881V366H882V358H882V350H888V342H891V334H905V326H916V318H940V310H941V302H948V294H952V286H961V278H966V270H979V262H985V254H992V246H996V238H1003V230H1006V222H1019V214H1036V206H1043V198H1048V190H1052V182H1141" fill="none" stroke="#216C66" stroke-width="3" stroke-dasharray="none"/>
+<text x="847" y="202" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="24" fill="#216C66" text-anchor="start">A</text>
+<path d="M820 390H840V382H857V374H887V366H912V358H925V350H938V342H946V334H953V326H966V318H966V310H971V302H973V294H990V286H993V278H995V270H1013V262H1019V254H1026V246H1045V238H1049V230H1060V222H1068V214H1072V206H1085V198H1100V190H1104V182H1141" fill="none" stroke="#A04430" stroke-width="3" stroke-dasharray="8 3"/>
+<text x="895" y="202" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="24" fill="#A04430" text-anchor="start">B</text>
+<text x="979" y="423" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="400" font-size="21" fill="#233930" text-anchor="middle">Value</text>
+<text x="978" y="474" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="400" font-size="23" fill="#52645A" text-anchor="middle">Where do the curves diverge?</text>
+</svg>

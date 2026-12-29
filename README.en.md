@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="README.md">中文</a> · <strong>English</strong>　 /　 <a href="#quick-start">Install</a>　 <a href="#templates">Templates</a>　 <a href="docs/tools.en.md">Tools</a>　 <a href="https://github.com/Gusuhanfeng/academic-writing/releases">Releases</a>
+  <a href="README.md">中文</a> · <strong>English</strong>　 /　 <a href="#workflow">Gallery</a>　 <a href="#quick-start">Install</a>　 <a href="#templates">Templates</a>　 <a href="docs/tools.en.md">Tools</a>　 <a href="https://github.com/Gusuhanfeng/academic-writing/releases">Releases</a>
 </p>
 
 **Academic Writing** is a bilingual research skill for Codex and Claude Code. Start with a question, a spreadsheet or a supervisor’s comments, or pick up an existing manuscript and slide deck where you left off.
 
+[![Editing an observational claim in Chinese and English](docs/assets/manuscript-review.en.svg)](references/editorial-review.md)
 <a name="use-cases"></a>
 
 ## What are you working on?
@@ -44,7 +45,7 @@ Choose the command for your client. Back up any existing local edits first. Star
 
 <a name="workflow"></a>
 
-## Try it with your own material
+## Examples and previews
 
 **Revise an annotated manuscript**
 
@@ -54,6 +55,7 @@ Choose the command for your client. Back up any existing local edits first. Star
 
 > The same samples were measured under different conditions. I want to see which samples changed most. Compare plot designs that keep the observations paired. Check the legend and axes at column width and include the plotting script.
 
+[![Strip, paired and cumulative distribution plots](docs/assets/figure-studies.en.svg)](references/scientific-figures.md)
 **Prepare a defense**
 
 > My audience is new to the topic. Use a real case from the paper to explain where the previous method failed, what we changed and how we tested it. Use my slide template and put the script in speaker notes.
@@ -67,12 +69,14 @@ The [local checker](docs/tools.en.md) can recalculate configured metrics and che
 
 </details>
 
+[![Editable slides showing retrieval and term weighting](docs/assets/seminar-preview.png)](templates/opening-defense.pptx)
 <a name="templates"></a>
 
 ## University templates and presentation starter
 
 The [Harbin Institute of Technology profile](references/hit-template-profile.md) covers proposal, progress and thesis formats. The editable slides use generic placeholders for institutional branding.
 
+[![Thesis template showing cover, contents and methods](docs/assets/thesis-preview.png)](templates/master-thesis.docx)
 | Template | Starting point |
 | :--- | :--- |
 | [Proposal · Word](templates/opening-report.docx) | Frame the research question, gaps in earlier studies and the proposed method. |

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="478" viewBox="0 0 1200 478" role="img"><title>From observation to manuscript</title>
+<rect width="1200" height="478" fill="#F6F4ED"/>
+<text x="42" y="51" font-family="Consolas, monospace" font-weight="700" font-size="23" fill="#A04430" text-anchor="start">A   /   DRAFT</text>
+<path d="M42 73L1158 73" stroke="#C6CABD" stroke-width="1"/>
+<text x="42" y="133" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="400" font-size="32" fill="#233930" text-anchor="start">Longer reading times were linked to higher scores.</text>
+<text x="42" y="182" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="400" font-size="30" fill="#A04430" text-anchor="start">This proves that reading longer raises scores.</text>
+<path d="M42 172L640 172" stroke="#A04430" stroke-width="2"/>
+<path d="M835 93L835 202" stroke="#C6CABD" stroke-width="1"/>
+<text x="865" y="120" font-family="Consolas, monospace" font-weight="700" font-size="23" fill="#A04430" text-anchor="start">REVIEW</text>
+<text x="865" y="158" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="400" font-size="24" fill="#233930" text-anchor="start">Does the study design</text>
+<text x="865" y="190" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="400" font-size="24" fill="#233930" text-anchor="start">support causation?</text>
+<path d="M42 222L1158 222" stroke="#C6CABD" stroke-width="1"/>
+<text x="42" y="267" font-family="Consolas, monospace" font-weight="700" font-size="23" fill="#216C66" text-anchor="start">B   /   REVISION AND TRANSLATION</text>
+<text x="42" y="324" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="700" font-size="32" fill="#233930" text-anchor="start">在这组样本中，阅读时间较长的学生在理解测试中得分较高。</text>
+<text x="42" y="375" font-family="Georgia, 'Songti SC', SimSun, serif" font-weight="400" font-size="28" fill="#233930" text-anchor="start">In this sample, students who read longer scored higher on the comprehension test.</text>
+<path d="M42 405L1158 405" stroke="#C6CABD" stroke-width="1"/>
+<text x="42" y="447" font-family="Arial, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-weight="400" font-size="24" fill="#52645A" text-anchor="start">Both versions name the sample and report an association without claiming causation.</text>
+</svg>
