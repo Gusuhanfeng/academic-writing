@@ -1,59 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="title desc">
-  <title id="title">学术写作</title>
-  <desc id="desc">从实验记录到论文与答辩</desc>
-  <defs>
-    <linearGradient id="ink" x2="1" y2="0.4">
-      <stop stop-color="#0c1c31"/><stop offset="1" stop-color="#103b46"/>
-    </linearGradient>
-    <linearGradient id="sheet" x2="0.9" y2="0.4">
-      <stop stop-color="#76c8c2"/><stop offset="0.53" stop-color="#fff3d7"/><stop offset="1" stop-color="#6ddad2"/>
-    </linearGradient>
-    <path id="leaf" d="M670 204 C787 207 846 119 932 216 S1100 222 1238 218"/>
-    <g id="stack" fill="none" stroke="url(#sheet)" stroke-width="1.65">
-      <use xlink:href="#leaf"/>
-      <use xlink:href="#leaf" transform="translate(0 7)"/>
-      <use xlink:href="#leaf" transform="translate(0 14)"/>
-      <use xlink:href="#leaf" transform="translate(0 21)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" role="img" aria-labelledby="title desc">
+  <title id="title">学术写作 · Academic Writing</title>
+  <desc id="desc">暖白色学术编辑风格封面。以证据为起点，让研究清晰抵达读者。右侧纸页示意将论断、来源与审查连接起来。</desc>
+  <rect width="1280" height="440" fill="#F3F0E8"/>
+  <path d="M48 67H1232M48 365H1232" stroke="#BABBAF"/>
+  <text x="48" y="42" font-family="Georgia,serif" font-size="18" letter-spacing="3" fill="#A34F3D">ACADEMIC WRITING</text>
+  <text x="1232" y="42" text-anchor="end" font-family="Consolas,monospace" font-size="13" letter-spacing="1.5" fill="#535C51">A RESEARCH WRITING SKILL</text>
+  <text x="48" y="177" font-family="'Noto Serif CJK SC','Source Han Serif SC','Songti SC',SimSun,serif" font-size="82" font-weight="700" letter-spacing="6" fill="#26332D">学术写作</text>
+  <rect x="51" y="211" width="40" height="3" fill="#A34F3D"/>
+  <text x="48" y="261" font-family="'Noto Serif CJK SC','Songti SC',SimSun,serif" font-size="28" fill="#26332D">以证据为起点，让研究清晰抵达读者。</text>
+  <text x="49" y="318" font-family="'Microsoft YaHei','Noto Sans CJK SC',sans-serif" font-size="16" letter-spacing="1" fill="#61685D">中文优先 / 中英双语 / Codex &amp; Claude Code</text>
+  <g transform="translate(832 97)">
+    <rect x="27" y="0" width="319" height="245" fill="#E3E3D8" stroke="#ADB3A5"/>
+    <rect x="12" y="11" width="319" height="245" fill="#F9F7F1" stroke="#ADB3A5"/>
+    <rect x="0" y="23" width="319" height="245" fill="#FFFEF8" stroke="#ADB3A5"/>
+    <rect x="25" y="46" width="29" height="29" fill="#A34F3D"/>
+    <text x="39.5" y="66" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#FFFEF8">a</text>
+    <text x="69" y="64" font-family="Consolas,monospace" font-size="12" letter-spacing="1.5" fill="#535C51">THE WORKING PAPER</text>
+    <path d="M25 91H290" stroke="#CFD0C3"/>
+    <path d="M33 127V222" stroke="#A34F3D"/>
+    <g fill="#FFFEF8" stroke="#A34F3D"><circle cx="33" cy="126" r="4"/><circle cx="33" cy="174" r="4"/><circle cx="33" cy="222" r="4"/></g>
+    <g font-family="Consolas,monospace" font-size="12" letter-spacing="1.4" fill="#26332D">
+      <text x="53" y="130">01  CLAIM</text><text x="53" y="178">02  SOURCE</text><text x="53" y="226">03  REVIEW</text>
     </g>
-  </defs>
-  <rect width="1280" height="340" fill="url(#ink)"/>
-  <g stroke="#a2ded8" fill="none" opacity=".18" stroke-dasharray="3 6">
-    <path d="M686 98H1244 M686 151H1244 M686 204H1244 M686 257H1244 M765 33V300 M930 33V300 M1095 33V300 M1200 33V300"/>
+    <g stroke="#CACFC2" stroke-width="3"><path d="M53 141H267M53 189H237M53 237H252"/></g>
+    <text x="277" y="145" font-family="Georgia,serif" font-size="12" fill="#A34F3D">[1]</text>
   </g>
-  <g fill="none" stroke="url(#sheet)" stroke-width="1.65">
-    <use xlink:href="#stack" opacity=".46"/>
-    <use xlink:href="#stack" transform="translate(0 28)" opacity=".26"/>
-    <path d="M672 201 C788 209 847 114 932 214 S1102 212 1238 212" opacity="0.50"/>
-    <path d="M674 198 C789 211 848 109 932 212 S1104 202 1238 206" opacity="0.52"/>
-    <path d="M676 195 C790 213 849 104 932 210 S1106 192 1238 200" opacity="0.54"/>
-    <path d="M678 192 C791 215 850 99 932 208 S1108 182 1238 194" opacity="0.56"/>
-    <path d="M680 189 C792 217 851 94 932 206 S1110 172 1238 188" opacity="0.58"/>
-    <path d="M682 186 C793 219 852 89 932 204 S1112 162 1238 182" opacity="0.61"/>
-    <path d="M684 183 C794 221 853 84 932 202 S1114 152 1238 176" opacity="0.63"/>
-    <path d="M686 180 C795 223 854 79 932 200 S1116 142 1238 170" opacity="0.65"/>
-    <path d="M688 177 C796 225 855 74 932 198 S1118 132 1238 164" opacity="0.67"/>
-    <path d="M690 174 C797 227 856 69 932 196 S1120 122 1238 158" opacity="0.69"/>
-    <path d="M692 171 C798 229 857 64 932 194 S1122 112 1238 152" opacity="0.71"/>
-    <path d="M694 168 C799 231 858 59 932 192 S1124 102 1238 146" opacity="0.73"/>
-    <path d="M696 165 C800 233 859 54 932 190 S1126 92 1238 140" opacity="0.75"/>
-    <path d="M698 162 C801 235 860 49 932 188 S1128 82 1238 134" opacity="0.77"/>
-    <path d="M700 159 C802 237 861 44 932 186 S1130 72 1238 128" opacity="0.79"/>
-    <path d="M702 156 C803 239 862 39 932 184 S1132 62 1238 122" opacity="0.82"/>
-    <path d="M704 153 C804 241 863 34 932 182 S1134 52 1238 116" opacity="0.84"/>
-    <path d="M706 150 C805 243 864 29 932 180 S1136 42 1238 110" opacity="0.86"/>
-    <path d="M708 147 C806 245 865 24 932 178 S1138 32 1238 104" opacity="0.88"/>
-    <path d="M710 144 C807 247 866 19 932 176 S1140 22 1238 98" opacity="0.90"/>
-    <path d="M712 141 C808 249 867 14 932 174 S1142 12 1238 92" opacity="0.92"/>
-    <path d="M714 138 C809 251 868 9 932 172 S1144 2 1238 86" opacity="0.94"/>
-    <path d="M716 135 C810 253 869 4 932 170 S1146 -8 1238 80" opacity="0.96"/>
-  </g>
-  <path d="M686 226 C763 213 806 242 930 143 S1095 71 1200 44" fill="none" stroke="#ffb370" stroke-width="3"/>
-  <g fill="#ffbf86" stroke="#102637" stroke-width="3">
-    <circle cx="686" cy="226" r="7"/><circle cx="930" cy="143" r="8"/><circle cx="1200" cy="44" r="7"/>
-  </g>
-  <g font-family="Arial, sans-serif">
-    <text x="64" y="76" fill="#ffbf86" font-size="21" letter-spacing="5" font-weight="bold">ACADEMIC WRITING</text>
-    <text x="60" y="187" fill="#fffaf1" font-family="Georgia, 'Noto Serif CJK SC', 'Songti SC', SimSun, serif" font-size="100" letter-spacing="9" font-weight="bold">学术写作</text>
-    <text x="65" y="267" fill="#b6e6e0" font-family="'Microsoft YaHei', 'PingFang SC', Arial, sans-serif" font-size="32">从实验记录到论文与答辩</text>
+  <g font-family="Consolas,monospace" font-size="14" fill="#535C51" letter-spacing="1">
+    <text x="49" y="406"><tspan fill="#A34F3D">01</tspan> / EVIDENCE FIRST</text>
+    <text x="475" y="406"><tspan fill="#A34F3D">02</tspan> / AUTHOR RESPECTED</text>
+    <text x="909" y="406"><tspan fill="#A34F3D">03</tspan> / CLEAR DELIVERY</text>
   </g>
 </svg>

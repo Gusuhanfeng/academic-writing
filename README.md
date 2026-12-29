@@ -1,31 +1,25 @@
 <p align="center">
-  <img src="docs/assets/cover.zh.svg" width="100%" alt="学术写作 · 从实验记录到论文与答辩" />
+  <img src="docs/assets/cover.zh.svg" width="100%" alt="学术写作 · Academic Writing" />
 </p>
 
 <p align="center">
   <strong>中文</strong> · <a href="README.en.md">English</a>　 /　 <a href="#quick-start">安装</a>　 <a href="#templates">模板</a>　 <a href="docs/tools.md">工具</a>　 <a href="https://github.com/Gusuhanfeng/academic-writing/releases">版本下载</a>
 </p>
 
-**Academic Writing** 支持在 Codex 和 Claude Code 中撰写中英文论文。你可以用它核对实验数字、绘制科研图表、按批注改稿，或把论文整理成答辩 PPT。
+**Academic Writing** 是一套面向 Codex 和 Claude Code 的中英文学术写作技能。可以从一份开题提纲、一张实验表或导师批注过的 Word 开始，也可以直接接手正在修改的论文和答辩稿。
 
 <a name="use-cases"></a>
 
-## 准确率提高了 2.4% 吗？
+## 你现在写到哪一步了？
 
-[示例数据](examples/research/results.csv)里，方案 A 的验证集准确率为 72.1%，方案 B 为 74.5%。相对增幅约为 **3.3%**。写进论文时，可以直接报告两者的差值。
-
-> 与方案 A 相比，方案 B 的验证集准确率提高了 2.4 个百分点。
-
-用同一份模拟数据核对[英文论文](examples/research/results.tex)和[中文讲稿](examples/research/talk.md)中的差值。
-
-<details>
-<summary>运行示例（仓库根目录，Python 3.10+）</summary>
-
-```sh
-python scripts/research_check.py verify examples/research/check.json
-```
-
-</details>
+| 手头的材料 | 可以交给它的工作 |
+| :--- | :--- |
+| **研究想法与文献** | 按研究问题归纳文献分歧，找出反例，把待验证的假设写成有对照的实验计划。 |
+| **实验记录与图表** | 核对样本、单位和统计口径，选择能看清组间差异或个体变化的图形，检查缩放后的可读性。 |
+| **Word 或 LaTeX 稿件** | 对照原文核查引文，整理公式和符号，找出方法、结果与结论之间缺失的论据。 |
+| **导师批注与审稿意见** | 从最新稿逐条修订，保留手工修改，标出正文改动的位置，起草审稿回复。 |
+| **中英文摘要** | 逐句比对术语、否定、因果关系和结论强度，避免译文改变原意。 |
+| **答辩 PPT 与讲稿** | 按听众和时长取舍内容，把方法和结果放在对应图旁，为关键结论准备追问与回答。 |
 
 <a name="quick-start"></a>
 
@@ -46,27 +40,53 @@ git clone https://github.com/Gusuhanfeng/academic-writing.git "$HOME/.claude/ski
 
 </details>
 
-首次安装选一条命令。已有同名目录时，先备份本地修改。新开对话，附上材料，试试这样写。
+首次安装时按客户端选择一条命令。已有同名目录时，先备份本地修改。新开对话，附上材料，用 `$academic-writing`（Codex）或 `/academic-writing`（Claude Code）指定技能。
 
-```text
-使用 academic-writing，对照实验表检查论文和答辩 PPT。
-逐处列出数字不一致的位置，区分百分比和百分点，保留我的手工修改。
-```
+<a name="workflow"></a>
+
+## 从一份材料开始
+
+**按批注修改论文**
+
+> 使用 academic-writing，以我刚上传的 Word 为准。保留我重写的讨论部分，逐条处理导师批注。原稿留档，另存清稿，把需要我判断的意见单独列出来。
+
+**把实验结果画成论文图**
+
+> 这张表记录了同一批样本在不同条件下的表现。我想看哪些样本变化最大。请比较几种画法，保留样本之间的配对关系，按论文栏宽检查图例和坐标轴，附上绘图脚本。
+
+**准备答辩**
+
+> 听众第一次接触这个课题。请从论文里选一个真实案例，讲清原方法在哪里出错、我们改了什么、如何验证改动有效。沿用我的答辩模板，讲稿写进备注。
+
+<details>
+<summary><strong>实验结果更新后，怎样同步论文、图表和讲稿？</strong></summary>
+
+把新实验表、绘图脚本和当前稿放在一起，指出哪份记录为准。先定位受影响的结论，再更新图表、题注、摘要和演示文稿。最后对照旧稿，检查哪些内容随结果改变，哪些仍需补做实验。
+
+[跨稿核对工具](docs/tools.md)可以按配置复算指标并检查指定文本。[修订指南](references/zh/reviewed-docx-revision.md)说明如何保留作者修改和批注原件。
+
+</details>
 
 <a name="templates"></a>
 
 ## 可编辑模板
 
-[开题报告](templates/opening-report.docx)　·　[中期报告](templates/midterm-report.docx)　·　[硕士论文](templates/master-thesis.docx)　·　[研讨与答辩 PPT](templates/opening-defense.pptx)
+| 模板 | 适合从哪里开始 |
+| :--- | :--- |
+| [开题报告 · Word](templates/opening-report.docx) | 整理研究问题、已有工作的局限和拟采用的方法。 |
+| [中期报告 · Word](templates/midterm-report.docx) | 对照开题计划，说明已完成的实验、遇到的问题与后续安排。 |
+| [硕士论文 · Word](templates/master-thesis.docx) | 沿用双语摘要、标题层级、题注和三线表样式。 |
+| [研讨与答辩 · PowerPoint](templates/opening-defense.pptx) | 挑选适合讲解方法、案例和验证结果的页面，替换示意图与示例内容。 |
 
-新建时复制模板，修订时沿用当前稿。提交前按院系要求替换示例数据、校标和声明页。
+新建文档时复制模板，已有稿件沿用原版式。学校有指定模板时，优先使用学校版本。校标和声明页的使用范围见[模板说明](NOTICE.md)。
 
-<a name="workflow"></a>
 <a name="handbook"></a>
 
-## 按任务查阅
+## 参考手册与工具
 
-[研究设计](references/zh/research-workflow.md) · [文献与引文](references/zh/literature-acquisition-and-library.md) · [科研绘图](references/zh/scientific-figures.md) · [批注修订](references/zh/reviewed-docx-revision.md) · [双语校对](references/zh/bilingual-equivalence.md) · [答辩演示](references/zh/academic-presentation-workflow.md) · [完整手册](SKILL.md)
+- **研究与写作**　[研究设计](references/zh/research-workflow.md) · [文献整理](references/zh/literature-acquisition-and-library.md) · [编辑与评审](references/zh/editorial-review.md) · [双语校对](references/zh/bilingual-equivalence.md)
+- **图表与演示**　[科研绘图](references/zh/scientific-figures.md) · [引文与公式](references/zh/citations-equations-figures.md) · [演示设计](references/zh/academic-presentation-workflow.md)
+- **本地工具**　[安装依赖与运行示例](docs/tools.md) · [交付检查](references/zh/review-and-release.md) · [完整技能入口](SKILL.md)
 
 ---
 
